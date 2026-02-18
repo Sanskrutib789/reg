@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ENTHUSIA 0.2 | College Fest</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PARALLAX BACKGROUND -->
+<div class="parallax"></div>
+
+<!-- DARK OVERLAY -->
+<div class="overlay"></div>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">ENTHUSIA <span>0.2</span></div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#events">Events</a></li>
+    <li><a href="#register">Register</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero glass">
+  <h1>ENTHUSIA 0.2</h1>
+  <p>Where Innovation Meets Culture</p>
+  <a href="#register" class="btn">Register Now</a>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="events glass">
+  <h2>🔥 Event Highlights</h2>
+
+  <div class="event-grid">
+    <div class="event-card">Code Sprint</div>
+    <div class="event-card">Hackathon</div>
+    <div class="event-card">Tech Quiz</div>
+    <div class="event-card">Dance Battle</div>
+    <div class="event-card">Battle of Bands</div>
+    <div class="event-card">Treasure Hunt</div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section id="register" class="register glass">
+  <h2>🎟 Fest Registration</h2>
+
+  <form id="festForm">
+    <input type="text" placeholder="Full Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="College Name" required>
+
+    <select required>
+      <option value="">Select Event</option>
+      <option>Code Sprint</option>
+      <option>Hackathon</option>
+      <option>Tech Quiz</option>
+      <option>Dance Battle</option>
+      <option>Battle of Bands</option>
+      <option>Treasure Hunt</option>
+    </select>
+
+    <button type="submit">Submit</button>
+    <p id="msg"></p>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 ENTHUSIA 0.2 | College Technical & Cultural Fest
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
